@@ -1,0 +1,1 @@
+here i will explain exactly how we check that the backend services are set up correctly and build proprly + linter checks
