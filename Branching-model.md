@@ -1,5 +1,4 @@
-## Branching model
- 
+
 We use a simplified version of **Git Flow**. It gives us a stable `main` branch for releases, a `dev` branch where features come together, and separate branches for features, releases and hotfixes.
  
 ### Why this model
