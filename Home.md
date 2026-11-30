@@ -1,7 +1,10 @@
 Welcome to the uvc-group-1 wiki!
 
+- [Backend setup checks](Backend-setup-checks)
+- [Branching model](Branching-model)
 - [CIN development pipeline](CIN-development-pipeline)
-- [CIN development pipeline](CIN-development-pipeline)
-- [CIN development pipeline](CIN-development-pipeline)
-
-- [CIN development pipeline](CIN-development-pipeline)
+- [Demonstration Feedback](Demonstration-Feedback)
+- [Retrospective Summaries](Retrospective-Summaries)
+- [Tests](Tests)
+- [User Stories](User-Stories)
+- [Using pull requests](Using-pull-requests)
