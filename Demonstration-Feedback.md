@@ -4,7 +4,7 @@ This page will host feedback notes from the bi-weekly demonstrations of our prot
 ## 2026-11-30
 ### Critiques on the Application
 * You need to properly separate the Control Tower(, Warehouse), DHL, Webshop, Customer, Hong Kong Novelty Goods Inc. and PRINTZ frontends visually.
-    * Get the different logo's for the organizations in the frontends, as this will help differentiate between DHL and GIFTS-4-U for example
+    * Get the different logos for the organizations in the frontends, as this will help differentiate between DHL and GIFTS-4-U for example
     * Use different color themes to differentiate between frontends (also related to branding, for example DHL uses predominantly red, yellow, black and white frequently)
     * Needless to say, this also means to separate the backends out: separate servers, webservers, microservices, etc.
     * Mike’s critique (verbatim): "Where the hell are we? It looked like the demo is all part of the control tower even though it isn’t -- we're clearly looking at different views."
@@ -14,7 +14,7 @@ Make sure to respect and use Nielsen’s Heuristics in the frontend
     * I anticipate that Mike is going to ask us questions about our UXD so we should be able to defend our UXD choices and cite a handful of Nielsen's Heuristics when doing so
 
 ### Critiques on the Prototype itself
-* Mike's critique (verbatim): "How do we know what the scenario is while the scenario is running? It’s nice to simulate a stuation, but it’s difficult for Fiona to see what the scenario is since she’ll have to remember the scenario description."
+* Mike's critique (verbatim): "How do we know what the scenario is while the scenario is running? It’s nice to simulate a situation, but it’s difficult for Fiona to see what the scenario is since she’ll have to remember the scenario description."
 * Mike's critique (verbatim): "The screen where you can see the different scenarios is titled “Control Tower” even though it isn’t. The demo should’ve started with “this is our demo, here are six scenarios, click on the “Start” button to get taken through a scenario."
 * Notification positions are inconsistent – some of the are in the top and the bottom.
 
