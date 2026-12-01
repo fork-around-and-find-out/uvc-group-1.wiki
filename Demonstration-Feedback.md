@@ -10,7 +10,7 @@ This page will host feedback notes from the bi-weekly demonstrations of our prot
     * Mike’s critique (verbatim): "Where the hell are we? It looked like the demo is all part of the control tower even though it isn’t -- we're clearly looking at different views."
     * Mike’s critique (verbatim): "Are we in DHL? Aren’t we in DHL?"
     * Mike’s critique (verbatim): "Get a brand logo on there -- 'hey, now we can see it’s DHL; Hey, now we can see it’s GIFTS-4-U'"
-Make sure to respect and use Nielsen’s Heuristics in the frontend
+* Make sure to respect and use Nielsen’s Heuristics in the frontend
     * I anticipate that Mike is going to ask us questions about our UXD so we should be able to defend our UXD choices and cite a handful of Nielsen's Heuristics when doing so
 
 ### Critiques on the Prototype itself
