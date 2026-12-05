@@ -794,11 +794,3 @@ These steps are in the event flow but no Must-have FR covers them. Where a Shoul
 | X1 | Webshop pulls status updates and delays from the Control Tower | US-042, US-008, US-025 |
 | X2 | Threshold crossed → task | US-036, US-001 |
 | X3 | Delay update → task | US-027, US-019 |
-
-### Open points found while writing
-
-- **Delivery time placement:** FR23 asks for a delivery time per product in the webshop; the stories show it only on the order creation page, calculated from the ordered quantity. FR23 should be reworded. See US-003.
-- **Hong Kong lead time:** the event flow says 14 days from order; FR32 says 2 weeks’ transport + 1 day. See US-018.
-- **Pre-made products:** the event flow has no warehouse → customer route for pre-made products (FR57). See US-005.
-- **Re-order quantity:** neither the requirements nor the event flow say how many units to re-order. See US-035.
-- **Warehouse preparation statuses:** the labels in US-038 are a proposal.
