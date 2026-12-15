@@ -84,3 +84,89 @@ Start: plan my work, save time, and stay on track.
 Stop: being late
 
 Keep: helping others and asking questions
+
+## 2026-12-12 - 23:59
+### Lukas
+**Team**
+
+Start: Writing SSKs on time
+
+Stop: Nothing comes to mind
+
+Keep: Having daily standups
+
+**Individual**
+
+Start: Paying more attention to what the code does
+
+Stop: Browsing internet while reviewing PRs and writing code
+
+Keep: Working on the project every day to keep the rhythm going
+
+### Tyrone
+**Team**
+
+Start: Start celebrating completed milestones.
+
+Stop: Stop forgetting to update task statuses.
+
+Keep: Keep supporting each other.
+
+**Individual**
+
+Start: Writing "Closes #x" in every PR so issues close automatically
+
+Stop: Stops have already been said by other team members
+
+Keep: Detailed reviews that request changes before approving
+
+### Andrei
+**Team**
+
+Start: Testing everything together earlier, not the day before the demo. Merging PRs more often so there are fewer conflicts. Replying faster when someone's waiting on a review or needs help. Preparing before the presentation so we don't panic while looking over files
+
+Stop: Having too many PRs open at the same time
+
+Keep: Reviewing each other's PRs properly. Helping each other when something breaks.
+
+**Individual**
+
+Start: Checking the user story's criteria before I start, so I build exactly what's asked
+
+Stop: Approving PRs without testing them myself
+
+Keep: Testing the whole app, not just my part. Doing my tasks on time. Reviewing and testing other people's PRs. Helping with merge conflicts
+
+### Darina
+**Team**
+
+Start: telling each other when we're available
+
+Stop: making prs without issues
+
+Keep: working together so well and helping each other
+
+**Individual**
+
+Start: giving my availability earlier if possible
+
+Stop: procrastinating making issues 
+
+Keep: eeping the the process organized as much as possible
+
+### Ula
+**Team**
+
+Start: Merge pull requests earlier so they don't pile up before the demo, and set a date after which we only fix bugs.
+
+Stop: Making big pull requests that cause conflicts for others.
+
+Keep: Clear pull request descriptions, reviewers testing the code themselves, testing the full flows, running the order flow together before the demo, and making a release after every demo.
+
+**Individual**
+
+Start: Splitting my work into smaller pull requests.
+
+Stop: Putting too much in one pull request and approving before I've tested everything.
+
+Keep:  Leaving comments on pull requests, testing the flows myself, and taking care of the release. 
