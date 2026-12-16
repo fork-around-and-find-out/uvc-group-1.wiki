@@ -1,4 +1,4 @@
-This page records the user stories that belong to each GIFTS-4-U release. The [User Stories](User-Stories) page contains the full requirements-level story list. Issue links below use the implementation stories created for Demo 2.
+This page records the user stories that belong to each GIFTS-4-U release. The [User Stories](User-Stories) page lists the initial issues. The [Must have user stories](Must-have-user-stories) page contains the story list that we targeted for this project. Issue links below use the latter list, since it is a reworked and updated version of the first iteration made to be completed within the project timeframe.
 
 ## Release summary
 
