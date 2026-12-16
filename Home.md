@@ -6,6 +6,7 @@ Welcome to the uvc-group-1 wiki!
 - [Demonstration Feedback](Demonstration-Feedback)
 - [Must-have user stories](Must-have-user-stories)
 - [Release schedule](Release-schedule)
+- [Hotfix releases](Hotfix-releases)
 - [Retrospective Summaries](Retrospective-Summaries)
 - [Static code analysis](Static-code-analysis)
 - [Environment parameters](Environment-parameters)
