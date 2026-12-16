@@ -5,6 +5,7 @@ Welcome to the uvc-group-1 wiki!
 - [CIN development pipeline](CIN-development-pipeline)
 - [Demonstration Feedback](Demonstration-Feedback)
 - [Must-have user stories](Must-have-user-stories)
+- [Release schedule](Release-schedule)
 - [Retrospective Summaries](Retrospective-Summaries)
 - [Tests](Tests)
 - [User Stories](User-Stories)
