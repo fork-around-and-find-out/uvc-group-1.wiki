@@ -8,6 +8,7 @@ Welcome to the uvc-group-1 wiki!
 - [Release schedule](Release-schedule)
 - [Retrospective Summaries](Retrospective-Summaries)
 - [Static code analysis](Static-code-analysis)
+- [Environment parameters](Environment-parameters)
 - [Tests](Tests)
 - [User Stories](User-Stories)
 - [Using pull requests](Using-pull-requests)
