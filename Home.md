@@ -7,6 +7,7 @@ Welcome to the uvc-group-1 wiki!
 - [Must-have user stories](Must-have-user-stories)
 - [Release schedule](Release-schedule)
 - [Retrospective Summaries](Retrospective-Summaries)
+- [Static code analysis](Static-code-analysis)
 - [Tests](Tests)
 - [User Stories](User-Stories)
 - [Using pull requests](Using-pull-requests)
