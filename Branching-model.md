@@ -7,6 +7,17 @@ We use a simple version of **Git Flow**: `main` holds the released versions, `de
 - We release at the end of every sprint and want a working version to show at each demo.
 - If something breaks in a release, we need a way to fix it quickly without taking half-finished work with it.
 With only a `main` branch, everything would go straight into the release, so there would be no safe place to test before a demo.
+
+We considered several alternative branching models:
+
+| Alternative | Why it is less suitable for us |
+|---|---|
+| GitHub Flow | Feature branches merge directly into `main`. This has no explicit integration or stabilisation branch, so unfinished sprint work could enter the demo baseline. |
+| Trunk-based development | Everyone commits frequently to `main`, relying heavily on CI, feature flags, and small changes. We maintain code, diagrams, product documents, and several microservices, making that discipline harder to enforce. |
+| Classic Git Flow | It adds more branch types and merge paths, but we already need only a simple integration and release process. The extra complexity would create more coordination without a meaningful benefit. |
+| Environment-based branching | Permanent branches such as `development`, `staging`, and `production` represent environments rather than individual work. They can drift and encourage promotion by branch merge instead of issue → PR → review. |
+| Forking workflow | Every contributor works in a personal fork. With five collaborators sharing this repository, it adds extra remotes and pull-request complexity without improving review or traceability. |
+| OneFlow | A single `main` branch with release branches and tags could work, but it removes `dev` as the clear integration area for the whole sprint and would require changing our established PR and demo process. |
  
 ### Why we changed our old way of working
  
